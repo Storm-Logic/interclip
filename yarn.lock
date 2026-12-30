@@ -484,10 +484,10 @@ strip-ansi@^6.0.0, strip-ansi@^6.0.1:
   dependencies:
     ansi-regex "^5.0.1"
 
-sweetalert2@^11.26.25:
-  version "11.26.25"
-  resolved "https://registry.yarnpkg.com/sweetalert2/-/sweetalert2-11.26.25.tgz#ba24ffb79c67648ac51f834620baa15866a56e35"
-  integrity sha512-+hunCOJdJ6FLj04T9YSLvvZXRjsvIkTeTKP2e4VF8CaBias961BTnWiSFAy7F/CM5eq3QK2Rraoc5Gzftslvkg==
+sweetalert2@^11.26.35:
+  version "11.26.35"
+  resolved "https://registry.yarnpkg.com/sweetalert2/-/sweetalert2-11.26.35.tgz#3d9f8644103e45c1b0904562d141a91d9285c657"
+  integrity sha512-GKZNPU1dE6v9ELslswwA1FL5uQ1/nghk7q26Bjq/hmPpaWVaxBWbJNEBNThxKHeNNWFNALb+5f4vVDlMVskFBA==
 
 undici-types@~8.3.0:
   version "8.3.0"
